@@ -42,5 +42,4 @@
 1. https://tetralogical.com/articles/
 1. http://www.miragecraft.com/articles/
 1. https://sarahchima.com/blog
-1. https://svenkadak.com/
 1. https://mattperry.is/writing-code
