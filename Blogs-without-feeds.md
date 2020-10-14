@@ -44,3 +44,4 @@
 1. http://www.miragecraft.com/articles/
 1. https://sarahchima.com/blog
 1. https://mattperry.is/writing-code
+1. https://blog.maximeheckel.com/
