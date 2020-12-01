@@ -11,7 +11,6 @@
 1. https://nicolaschevobbe.com/
 1. https://inrupt.com/blog
 1. https://simonsmith.io/
-1. https://www.jayfreestone.com/writing
 1. https://blog.eqrion.net/
 1. https://codyhouse.co/blog
 1. https://daliborgogic.com/
