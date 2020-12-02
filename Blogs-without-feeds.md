@@ -44,3 +44,5 @@
 1. https://sarahchima.com/blog
 1. https://mattperry.is/writing-code
 1. https://blog.maximeheckel.com/
+1. https://sheribyrnehaber.com/
+1. https://brianbondy.com/
