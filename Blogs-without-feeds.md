@@ -16,6 +16,7 @@
 1. https://daliborgogic.com/
 1. https://adamlynch.com/
 1. https://blog.benmyers.dev/
+1. https://www.davidmacd.com/blog/testing-blog.html
 1. https://karlgroves.com/
 1. https://www.simontaggart.com/posts/
 1. https://blog.twitter.com/engineering/en_us.html
