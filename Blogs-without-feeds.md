@@ -47,4 +47,3 @@
 1. https://blog.maximeheckel.com/
 1. https://sheribyrnehaber.com/
 1. https://brianbondy.com/
-1. https://timseverien.com/posts/
