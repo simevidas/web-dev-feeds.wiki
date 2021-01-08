@@ -24,7 +24,6 @@
 1. https://samsaccone.com/
 1. https://www.hjorthhansen.dev/
 1. https://leerob.io/blog/
-1. https://johndjameson.com/
 1. https://graficos.net/blog
 1. https://www.alexrp.co.uk
 1. https://margie.netlify.com/blog/
