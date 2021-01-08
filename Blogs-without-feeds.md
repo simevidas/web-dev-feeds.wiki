@@ -9,7 +9,6 @@
 1. https://juffalow.com/
 1. https://moiety.me/thinks/
 1. https://nicolaschevobbe.com/
-1. https://inrupt.com/blog
 1. https://simonsmith.io/
 1. https://blog.eqrion.net/
 1. https://codyhouse.co/blog
