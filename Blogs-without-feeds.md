@@ -45,3 +45,4 @@
 1. https://patrickbrosset.com/articles/
 1. https://www.grantfortheweb.org/blog/
 1. https://tobireif.com/posts/
+1. https://www.irigoyen.dev/blog/
