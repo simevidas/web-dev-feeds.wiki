@@ -46,3 +46,4 @@
 1. https://www.grantfortheweb.org/blog/
 1. https://tobireif.com/posts/
 1. https://www.irigoyen.dev/blog/
+1. https://bandarra.me/
