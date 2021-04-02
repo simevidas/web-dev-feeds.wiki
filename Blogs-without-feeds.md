@@ -34,7 +34,6 @@
 1. https://gregives.co.uk/blog/
 1. https://webcloud.se/
 1. https://www.atrost.com/posts/
-1. https://www.erikkroes.nl/blog/
 1. https://ninjarockstar.dev/
 1. https://jec.fyi/blog
 1. https://tetralogical.com/articles/
