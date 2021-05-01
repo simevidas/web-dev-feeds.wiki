@@ -3,7 +3,6 @@
 1. https://team-usability.de/en/Blog.html
 1. https://aibolik.github.io/
 1. https://www.polymer-project.org/blog/
-1. https://paulmillr.com/
 1. https://smalldata.tech/blog
 1. https://www.aetherpoint.com/writing/
 1. https://juffalow.com/
