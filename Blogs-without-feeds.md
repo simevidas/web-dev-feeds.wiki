@@ -52,3 +52,4 @@
 1. https://avif.io/blog/
 1. https://pixelambacht.nl/
 1. https://lit.dev/blog/
+1. https://sarah.dev/writing
