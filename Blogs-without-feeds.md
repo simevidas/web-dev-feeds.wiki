@@ -53,3 +53,4 @@
 1. https://pixelambacht.nl/
 1. https://lit.dev/blog/
 1. https://sarah.dev/writing
+1. https://tpiros.dev/blog/
