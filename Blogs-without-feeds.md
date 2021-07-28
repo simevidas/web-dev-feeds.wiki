@@ -55,3 +55,4 @@
 1. https://sarah.dev/writing
 1. https://tpiros.dev/blog/
 1. https://www.hassellinclusion.com/blog/
+1. https://ognjen.io/posts/
