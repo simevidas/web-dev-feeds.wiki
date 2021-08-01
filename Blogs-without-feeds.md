@@ -56,3 +56,4 @@
 1. https://tpiros.dev/blog/
 1. https://www.hassellinclusion.com/blog/
 1. https://ognjen.io/posts/
+1. https://marektoth.com/blog/
