@@ -1,3 +1,5 @@
+## No feed
+
 1. https://jgw96.github.io/blog/archives/
 1. https://accessuse.eu/en/blog-en.html
 1. https://team-usability.de/en/Blog.html
@@ -58,3 +60,9 @@
 1. https://marektoth.com/blog/
 1. https://blog.azuki.vip/post/
 1. https://blog.pwabuilder.com/
+
+## Feed broke
+
+1. https://www.julian.io/
+1. https://robertcooper.me/blog 
+1. https://alexcarpenter.me/posts
