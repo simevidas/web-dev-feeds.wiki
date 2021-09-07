@@ -60,6 +60,7 @@
 1. https://marektoth.com/blog/
 1. https://blog.azuki.vip/post/
 1. https://blog.pwabuilder.com/
+1. https://elisehe.in/
 
 ## Feed broke
 
