@@ -46,7 +46,6 @@
 1. https://tobireif.com/posts/
 1. https://bandarra.me/
 1. https://www.gwhitworth.com/posts/
-1. https://jasonformat.com/
 1. https://pm.dartus.fr/blog/
 1. https://fingerprintjs.com/blog/
 1. https://mattbutterfield.com/blog
