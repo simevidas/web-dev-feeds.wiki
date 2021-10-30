@@ -63,6 +63,7 @@
 1. https://uselessdivs.com/blog/
 1. https://elisehe.in/
 1. https://marektoth.com/blog/
+1. https://blog.pwabuilder.com/
 
 ## Feed broke
 
