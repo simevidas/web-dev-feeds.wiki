@@ -35,7 +35,6 @@
 1. https://www.atrost.com/posts/
 1. https://ninjarockstar.dev/
 1. https://jec.fyi/blog
-1. https://tetralogical.com/articles/
 1. http://www.miragecraft.com/articles/
 1. https://sarahchima.com/blog
 1. https://mattperry.is/writing-code
