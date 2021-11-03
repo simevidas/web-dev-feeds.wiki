@@ -29,7 +29,6 @@
 1. https://margie.netlify.com/blog/
 1. https://davidea.st/
 1. https://leucosite.com/
-1. https://dillionmegida.com/
 1. https://kenneth.io/posts
 1. https://gregives.co.uk/blog/
 1. https://webcloud.se/
