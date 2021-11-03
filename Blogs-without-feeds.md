@@ -53,7 +53,6 @@
 1. https://tpiros.dev/blog/
 1. https://www.hassellinclusion.com/blog/
 1. https://marektoth.com/blog/
-1. https://blog.azuki.vip/post/
 1. https://blog.pwabuilder.com/
 1. https://elisehe.in/
 1. https://uselessdivs.com/blog/
