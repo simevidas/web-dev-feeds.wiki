@@ -58,6 +58,7 @@
 1. https://elisehe.in/
 1. https://marektoth.com/blog/
 1. https://www.giovannibenussi.com/
+1. https://nemzes.net/posts/
 
 ## Feed broke
 
