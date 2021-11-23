@@ -60,6 +60,7 @@
 1. https://www.giovannibenussi.com/
 1. https://nemzes.net/posts/
 1. https://timmykokke.com/
+1. https://www.strictmode.io/
 
 ## Feed broke
 
