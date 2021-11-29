@@ -61,6 +61,7 @@
 1. https://nemzes.net/posts/
 1. https://timmykokke.com/
 1. https://www.strictmode.io/
+1. https://lamplightdev.com/blog/
 
 ## Feed broke
 
