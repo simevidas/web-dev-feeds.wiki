@@ -69,3 +69,7 @@
 1. https://robertcooper.me/blog 
 1. https://alexcarpenter.me/posts
 1. https://www.sung.codes/blog
+
+## Site down
+
+1. https://svenkadak.com/blog
