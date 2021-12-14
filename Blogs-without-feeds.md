@@ -47,7 +47,6 @@
 1. https://a11y-collective.com/blog/
 1. https://avif.io/blog/
 1. https://pixelambacht.nl/
-1. https://lit.dev/blog/
 1. https://sarah.dev/writing
 1. https://tpiros.dev/blog/
 1. https://www.hassellinclusion.com/blog/
