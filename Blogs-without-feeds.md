@@ -70,5 +70,3 @@
 ## Site down
 
 1. https://svenkadak.com/blog
-1. https://j.vehent.org/blog/
-1. https://www.tomanthony.co.uk/blog/
