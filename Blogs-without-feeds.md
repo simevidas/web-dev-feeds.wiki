@@ -7,7 +7,7 @@
 1. https://www.polymer-project.org/blog/
 1. https://smalldata.tech/blog
 1. https://www.aetherpoint.com/writing/
-1. https://juffalow.com/
+1. https://juffalow.com/blog
 1. https://moiety.me/thinks/
 1. https://nicolaschevobbe.com/
 1. https://simonsmith.io/
