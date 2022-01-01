@@ -59,7 +59,6 @@
 1. https://www.strictmode.io/
 1. https://lamplightdev.com/blog/
 1. https://www.craigabbott.co.uk/blog/
-1. https://www.simeongriggs.dev/
 
 ## Feed broke
 
