@@ -66,4 +66,3 @@
 ## Site down
 
 1. https://svenkadak.com/blog
-1. https://samsaffron.com
