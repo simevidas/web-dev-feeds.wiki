@@ -50,13 +50,16 @@
 1. https://marektoth.com/blog/
 1. https://elisehe.in/
 1. https://uselessdivs.com/blog/
-1. https://www.giovannibenussi.com/
 1. https://nemzes.net/posts/
 1. https://www.strictmode.io/
 1. https://lamplightdev.com/blog/
 1. https://tomvanantwerp.com/writing/#technical-writing
 1. https://thinkdobecreate.com/articles/
 1. https://nemzes.net/posts/
+
+## Feed incorrect
+
+1. https://www.giovannibenussi.com/
 
 ## Feed broke
 
