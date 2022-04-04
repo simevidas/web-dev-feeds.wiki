@@ -54,7 +54,6 @@
 1. https://www.strictmode.io/
 1. https://lamplightdev.com/blog/
 1. https://tomvanantwerp.com/writing/#technical-writing
-1. https://thinkdobecreate.com/articles/
 
 ## Feed incorrect
 
