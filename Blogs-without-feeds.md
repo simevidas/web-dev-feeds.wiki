@@ -61,7 +61,6 @@
 ## Feed broke
 
 1. https://www.julian.io/
-1. https://robertcooper.me/blog 
 1. https://alexcarpenter.me/posts
 1. https://www.sung.codes/blog
 
