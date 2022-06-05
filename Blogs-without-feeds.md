@@ -25,7 +25,6 @@
 1. https://graficos.net/blog
 1. https://www.alexrp.co.uk
 1. https://margie.netlify.com/blog/
-1. https://davidea.st/
 1. https://leucosite.com/
 1. https://kenneth.io/posts
 1. https://gregives.co.uk/blog/
