@@ -54,6 +54,7 @@
 1. https://tomvanantwerp.com/writing/#technical-writing
 1. https://leininger.tech/words/
 1. https://jeffrey.yasskin.info/archive/
+1. https://jamesknelson.com/
 
 ## Feed incorrect
 
