@@ -58,6 +58,8 @@
 1. https://testingaccessibility.com/articles
 1. https://robbowen.digital/writing
 1. https://eslint.org/blog/
+1. https://pvdz.ee/weblog
+1. https://pvdz.ee/notes
 
 ## Feed incorrect
 
