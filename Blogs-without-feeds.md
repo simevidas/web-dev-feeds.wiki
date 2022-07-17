@@ -64,6 +64,7 @@
 ## Feed incorrect
 
 1. https://www.giovannibenussi.com/
+1. https://svgees.us/blog/
 
 ## Feed broke
 
