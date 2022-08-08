@@ -46,7 +46,6 @@
 1. https://tpiros.dev/blog/
 1. https://www.hassellinclusion.com/blog/
 1. https://marektoth.com/blog/
-1. https://elisehe.in/
 1. https://uselessdivs.com/blog/
 1. https://nemzes.net/posts/
 1. https://www.strictmode.io/
