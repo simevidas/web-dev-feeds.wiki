@@ -54,7 +54,6 @@
 1. https://leininger.tech/words/
 1. https://jeffrey.yasskin.info/archive/
 1. https://jamesknelson.com/
-1. https://testingaccessibility.com/articles
 1. https://robbowen.digital/writing
 1. https://pvdz.ee/weblog
 1. https://pvdz.ee/notes
