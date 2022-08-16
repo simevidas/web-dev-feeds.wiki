@@ -59,6 +59,7 @@
 1. https://pvdz.ee/notes
 1. https://elisehe.in/
 1. https://robbowen.digital/writing
+1. https://bholmes.dev/blog/
 
 ## Feed incorrect
 
