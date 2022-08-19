@@ -60,7 +60,7 @@
 1. https://elisehe.in/
 1. https://robbowen.digital/writing
 1. https://bholmes.dev/blog/
-1. https://react-spectrum.adobe.com/blog/index.html
+1. https://react-spectrum.adobe.com/blog
 
 ## Feed incorrect
 
