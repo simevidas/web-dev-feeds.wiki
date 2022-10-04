@@ -57,7 +57,6 @@
 1. https://robbowen.digital/writing
 1. https://pvdz.ee/weblog
 1. https://pvdz.ee/notes
-1. https://robbowen.digital/writing
 1. https://bholmes.dev/blog/
 1. https://react-spectrum.adobe.com/blog/
 1. https://frontend.horse/articles/
