@@ -60,6 +60,7 @@
 1. https://bholmes.dev/blog/
 1. https://react-spectrum.adobe.com/blog/
 1. https://frontend.horse/articles/
+1. https://www.maxiferreira.com/
 
 ## Feed incorrect
 
