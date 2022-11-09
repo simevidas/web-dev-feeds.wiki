@@ -61,6 +61,7 @@
 1. https://react-spectrum.adobe.com/blog/
 1. https://frontend.horse/articles/
 1. https://www.maxiferreira.com/
+1. https://jessbudd.com/blog/
 
 ## Feed incorrect
 
