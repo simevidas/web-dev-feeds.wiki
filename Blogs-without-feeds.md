@@ -1,4 +1,4 @@
-## No feed
+TODO: Go through list. Move everything to issues.md. For every blog that posted recently, request a feed. Put all other blogs in No feed section at the end. Finally, when everything is done (including issues in Feedbro), move issues.md to README.
 
 1. https://jgw96.github.io/blog/archives/
 1. https://accessuse.eu/en/blog-en.html
@@ -63,19 +63,3 @@
 1. https://www.maxiferreira.com/
 1. https://jessbudd.com/blog/
 1. https://www.keithcirkel.co.uk/
-
-## Feed incorrect
-
-1. https://www.giovannibenussi.com/
-1. https://svgees.us/blog/
-
-## Feed broke
-
-1. https://www.julian.io/
-1. https://alexcarpenter.me/posts
-1. https://www.sung.codes/blog
-1. https://pcwalton.github.io/
-
-## Site down
-
-1. https://svenkadak.com/blog
