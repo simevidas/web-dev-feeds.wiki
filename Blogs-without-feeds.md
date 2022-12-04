@@ -1,18 +1,5 @@
 TODO: Go through list. Move everything to issues.md. For every blog that posted recently, request a feed. Put all other blogs in No feed section at the end. Finally, when everything is done (including issues in Feedbro), move issues.md to README. After that, add instructions for importing OPML to Feedbro and bump version to 2.0.
 
-1. https://jgw96.github.io/blog/archives/
-1. https://accessuse.eu/en/blog-en.html
-1. https://team-usability.de/en/Blog.html
-1. https://aibolik.github.io/
-1. https://www.polymer-project.org/blog/
-1. https://smalldata.tech/blog
-1. https://www.aetherpoint.com/writing/
-1. https://moiety.me/thinks/
-1. https://nicolaschevobbe.com/
-1. https://simonsmith.io/
-1. https://codyhouse.co/blog
-1. https://daliborgogic.com/
-1. https://adamlynch.com/
 1. https://www.davidmacd.com/blog/testing-blog.html
 1. https://karlgroves.com/
 1. https://www.simontaggart.com/posts/
